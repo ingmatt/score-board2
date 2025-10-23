@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="home">
+                <h3 class="board-title-home">HOME</h3>
+                <h4 id="home-score">0</h4>
+                <div>
+                    <button onclick="addPoints('home', 1)">+1</button>
+                    <button onclick="addPoints('home', 2)">+2</button>
+                    <button onclick="addPoints('home', 3)">+3</button>
+                </div>
+            </div>
+            <div class="guest">
+                <h3 class="board-title-guest">GUEST</h3>
+                <h4 id="guest-score">0</h4>
+                <div>
+                    <button onclick="addPoints('guest', 1)">+1</button>
+                    <button onclick="addPoints('guest', 2)">+2</button>
+                    <button onclick="addPoints('guest', 3)">+3</button>
+                </div>
+            </div>
+        </div>
+        <button class="reset-btn" onclick="resetGame()">Reset</button>
+        <script src="index.js"></script>
+    </body>
+</html>

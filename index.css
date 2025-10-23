@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.container {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    border-radius: 5px;
+    width: 500px;
+    height: 300px;
+    background-color: #1B244A;
+}
+
+.home, .guest {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 45%;
+    margin-top: 10px;
+}
+
+.board-title-home, .board-title-guest {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 48px;
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#home-score, #guest-score {
+    background-color: black;
+    color: red;
+    font-family: "Bitcount Grid Single", monospace;
+    font-weight: 300;
+    text-align: center;
+    height: 120px;
+    width: 140px;
+    font-size: 90px;
+    line-height: 120px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-radius: 10px;
+
+}
+
+
+
+.reset-btn {
+    margin-top: 20px;
+    color: #1B244A;
+    border: 2px solid #1B244A;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+button:hover {
+    color: red;
+    border: 2px solid red;
+}
+
+button {
+    background: none;
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 9px 18px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
