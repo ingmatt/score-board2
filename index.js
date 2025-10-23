@@ -15,3 +15,6 @@ function resetGame() {
     homeScore.textContent = 0
     guestScore.textContent = 0
 }
+
+window.addPoints = addPoints;
+window.resetGame = resetGame;
